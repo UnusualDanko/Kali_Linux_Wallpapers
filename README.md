@@ -1,11 +1,7 @@
-Kali Linux Wallpapers
+# Kali Linux Wallpapers
 
 A collection of minimalist wallpapers inspired by Kali Linux, cybersecurity, technology and pop culture.
-KALI LINUX
-
-MINIMALIST
-
-4K UHD TARGET
+*KALI LINUX*    *MINIMALIST*   *4K UHD TARGET*
 
 
 About
@@ -34,4 +30,4 @@ Suggestions, wallpaper requests and community contributions are welcome. Feel fr
 Support
 If you enjoy the collection, consider starring the repository and sharing it with the Linux community.
 
-Stay curious. Keep learning. Customize everything.
+~Stay curious. Keep learning. Customize everything.~
